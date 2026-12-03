@@ -10,7 +10,6 @@ public class Day4 {
         // int n = 512;
         // for (int i = 0; i < 32; i++) {
         //     double val = Math.pow(2, i);
-
         //     if (val == n) {
         //         System.out.println(val + "is a power of 2"); 
         //     }else {
@@ -58,6 +57,62 @@ public class Day4 {
         //     System.out.println();
         // }
         // // ==================== QUESTION 4  (Pattern X) ====================
+        // // ==================== QUESTION 5  (Happy Number) ====================
+        // int n = 12;
 
+        // while (n >= 10) {
+        //     int dup = n;
+        //     int total = 0;
+        //     while (dup != 0) {
+        //         int r = dup % 10;
+        //         total += (int) Math.pow(r, 2);
+
+        //         dup /= 10;
+        //     }
+        //     n = total;
+        // }
+
+        // if (n == 1) {
+        //     System.out.println("Happy");
+        // } else {
+        //     System.out.println("NOT Happy");
+        // }
+
+        // // ==================== QUESTION 5  (Happy Number) ====================
+        // // ==================== QUESTION 6  (FizzBuzz) ====================
+        // // ==================== QUESTION 6  (FizzBuzz) ====================
+        // // ==================== QUESTION 7  (FizzBuzz) ====================
+
+
+        // int age = 78;
+
+        // if(age >= 18 && age < 60) {
+        //     System.out.println("Adult");
+        // }
+
+        // else if(age >= 60){
+        //     System.out.println("Senior Citizen");
+        // }
+
+        // else {
+        //     System.out.println("Minor");
+        // }
+
+
+        int marks = 49;
+
+        if(marks >= 90 && marks <= 100)
+            System.out.println("Grade A");
+
+        else if(marks > 80 && marks < 90)
+            System.out.println("Grade B");
+
+        else if(marks > 70 && marks < 80)
+            System.out.println("Grade C");
+        
+        else 
+            System.out.println("Grade Fail");
+
+            
     }
 }

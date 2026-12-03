@@ -59,60 +59,74 @@ public class Day4 {
         // // ==================== QUESTION 4  (Pattern X) ====================
         // // ==================== QUESTION 5  (Happy Number) ====================
         // int n = 12;
-
         // while (n >= 10) {
         //     int dup = n;
         //     int total = 0;
         //     while (dup != 0) {
         //         int r = dup % 10;
         //         total += (int) Math.pow(r, 2);
-
         //         dup /= 10;
         //     }
         //     n = total;
         // }
-
         // if (n == 1) {
         //     System.out.println("Happy");
         // } else {
         //     System.out.println("NOT Happy");
         // }
-
         // // ==================== QUESTION 5  (Happy Number) ====================
-        // // ==================== QUESTION 6  (FizzBuzz) ====================
-        // // ==================== QUESTION 6  (FizzBuzz) ====================
-        // // ==================== QUESTION 7  (FizzBuzz) ====================
-
-
-        // int age = 78;
-
-        // if(age >= 18 && age < 60) {
-        //     System.out.println("Adult");
+        // // ==================== QUESTION 6  (FizzBuzz LeetCode ) ====================
+        // // // ==================== QUESTIONS  ====================
+        // // int age = 78;
+        // // if(age >= 18 && age < 60) {
+        //     //     System.out.println("Adult");
+        //     // }
+        //     // else if(age >= 60){
+        //         //     System.out.println("Senior Citizen");
+        //         // }
+        //         // else {
+        //             //     System.out.println("Minor");
+        //             // }
+        //             int marks = 49;
+        // if(marks >= 90 && marks <= 100)
+        //     System.out.println("Grade A");
+        // else if(marks > 80 && marks < 90)
+        //     System.out.println("Grade B");
+        // else if(marks > 70 && marks < 80)
+        //     System.out.println("Grade C");
+        // else 
+        //     System.out.println("Grade Fail");
+        // // // ==================== QUESTIONS  ====================
+        // // // ==================== QUESTION (Two Sum) (BRUTE FORCE) ====================
+        // int[] arr = {2, 7, 11, 15};
+        // int target = 180;
+        // boolean flag = false;
+        // int a = 0;
+        // int b = 0;
+        // for (int i = 0; i < arr.length; i++) {
+        //     for (int j = i+1; j < arr.length; j++) {
+        //         if (arr[i] + arr[j] == target) 
+        //         {
+        //             a = i;
+        //             b = j;
+        //             flag = true;
+        //             break;
+        //         } 
+        //     }
         // }
-
-        // else if(age >= 60){
-        //     System.out.println("Senior Citizen");
-        // }
-
-        // else {
-        //     System.out.println("Minor");
-        // }
-
-
-        int marks = 49;
-
-        if(marks >= 90 && marks <= 100)
-            System.out.println("Grade A");
-
-        else if(marks > 80 && marks < 90)
-            System.out.println("Grade B");
-
-        else if(marks > 70 && marks < 80)
-            System.out.println("Grade C");
+        // System.out.println(flag ? "Target Found at indexes = (" + a + ", " + b + ")" : "Target NOT found");
+        // // // ==================== QUESTION (Two Sum) ====================
+        // // // ==================== QUESTION (Two Sum) (HASHMAP) ====================
+        // int[] arr = {2, 7, 11, 15};
+        // int target = 9;
+        // HashMap<Integer, Integer> hashMap = new HashMap<>();
+        // for (int i = 0; i < arr.length; i++) {
+        //     int diff = target - arr[i];
+        //     if (hashMap.containsKey(diff)) {
+        //         System.out.println("Target found by adding indexes = (" + i + ", " + (hashMap.get(diff)) + ")");
+        //     }
+        //     hashMap.put(arr[i], i);
+        // // // ==================== QUESTION (Two Sum) (HASHMAP) ====================
         
-        else 
-            System.out.println("Grade Fail");
-
-            
     }
 }

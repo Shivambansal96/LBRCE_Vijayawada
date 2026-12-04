@@ -23,10 +23,10 @@
 | Progress | Day | What's inside | Source |
 |----------|-----|---------------|--------|
 | ✅ Complete | **Day 1** | Number problems, digit logic, bit manipulation, and divisors | [Day1.java](Day1.java) |
+| 🏖️ Holiday | **Day 2** | No classes or coding exercises scheduled | [Day2.java](Day2.java) |
 | ✅ Complete | **Day 3** | Recursion basics and spiral traversal of a matrix | [Day3.java](Day3.java) |
-| 🟡 In progress | **Day 4** | Power-of-two check, water-tank simulation, patterns, and a happy-number exercise | [Day4.java](Day4.java) |
-
-> **Day 2 isn't listed yet:** its Java source file isn't in the repository. The navigation will be updated when it's added.
+| ✅ Complete | **Day 4** | Power-of-two check, water-tank simulation, patterns, grading, and Two Sum | [Day4.java](Day4.java) |
+| 🟡 In progress | **Day 5** | Merge two sorted arrays and Roman numeral conversion | [Day5.java](Day5.java) |
 
 ---
 
@@ -73,7 +73,7 @@ Special thanks to:
 
 ---
 
-**Last Updated**: Dec 3, 2026  
+**Last Updated**: Dec 4, 2026  
 **Course Version**: 1.0  
 **Maintained by**: Technical Trainer ([Shivam Bansal](https://shivambansal.co.in))
 

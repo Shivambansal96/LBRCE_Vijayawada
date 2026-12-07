@@ -26,12 +26,10 @@
 | 🏖️ Holiday | **Day 2** | No classes or coding exercises scheduled | [Day2.java](Day2.java) |
 | ✅ Complete | **Day 3** | Recursion basics and spiral traversal of a matrix | [Day3.java](Day3.java) |
 | ✅ Complete | **Day 4** | Power-of-two check, water-tank simulation, patterns, grading, and Two Sum | [Day4.java](Day4.java) |
-| 🟡 In progress | **Day 5** | Merge two sorted arrays and Roman numeral conversion | [Day5.java](Day5.java) |
+| ✅ Complete | **Day 5** | Merge two sorted arrays and Roman numeral conversion | [Day5.java](Day5.java) |
+| ✅ Complete | **Day 6** | Recursion flow, string compression, frequency counting, first unique character, missing number, maximum subarray sum, and unique digits in a range | [Day6.java](Day6.java) |
 
 ---
-
-
-
 
 ## 📧 Support & Communication
 
@@ -58,22 +56,21 @@ Special thanks to:
 
 ## 📈 Course Statistics
 
-**Total Content:**
-<!-- - 12 Days of comprehensive DSA teaching -->
-- 50+ Code examples
-- 100+ Practice problems
-- 20+ Complex visualizations
-- 15+ External resources
+**Repository Content:**
+- 6 Java practice files
+- Day 1 to Day 6 exercises
+- Number problems, recursion, matrices, arrays, strings, and Java collections
 
 **Learning Outcomes:**
-<!-- - 12 different data structures -->
-- 20+ algorithms
-- Real-world applications for each concept
-- Interview preparation for top tech companies
+- Core Java fundamentals
+- DSA problem-solving approaches
+- Recursion and iterative logic
+- Array, matrix, string, and collection operations
+- Interview-oriented practice problems
 
 ---
 
-**Last Updated**: Dec 4, 2026  
+**Last Updated**: Dec 7, 2026  
 **Course Version**: 1.0  
 **Maintained by**: Technical Trainer ([Shivam Bansal](https://shivambansal.co.in))
 

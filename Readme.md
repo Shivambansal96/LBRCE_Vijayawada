@@ -10,6 +10,9 @@
 ![Days](https://img.shields.io/badge/Duration-10%20Days-brightgreen?style=flat-square)
 ![Status](https://img.shields.io/badge/Status-Ongoing%20🔄-orange?style=flat-square)
 
+[Java Collections Framework PPT](https://canva.link/jcoydtjpoltbdii)  👈Click 
+<!-- [Java Questions](https://canva.link/gkgxetl746h6qab)  👈Click  -->
+
 
 
 ### 🚀 *Welcome to the 10-day journey of CRT in Java!* 🎯
@@ -20,14 +23,17 @@
 
 ## 📚 Quick Navigation
 
-| Progress | Day | What's inside | Source |
-|----------|-----|---------------|--------|
-| ✅ Complete | **Day 1** | Number problems, digit logic, bit manipulation, and divisors | [Day1.java](Day1.java) |
-| 🏖️ Holiday | **Day 2** | No classes or coding exercises scheduled | [Day2.java](Day2.java) |
-| ✅ Complete | **Day 3** | Recursion basics and spiral traversal of a matrix | [Day3.java](Day3.java) |
-| ✅ Complete | **Day 4** | Power-of-two check, water-tank simulation, patterns, grading, and Two Sum | [Day4.java](Day4.java) |
-| ✅ Complete | **Day 5** | Merge two sorted arrays and Roman numeral conversion | [Day5.java](Day5.java) |
-| ✅ Complete | **Day 6** | Recursion flow, string compression, frequency counting, first unique character, missing number, maximum subarray sum, and unique digits in a range | [Day6.java](Day6.java) |
+| Progress | Day | Practice topics & LeetCode matches | Source |
+|----------|-----|-----------------------------------|--------|
+| ✅ Complete | **Day 1** | **🧠 Practice**<br><kbd>Sign checks</kbd> <kbd>Tiered billing</kbd> <kbd>Integer reversal</kbd> <kbd>Palindromes</kbd> <kbd>Armstrong numbers</kbd> <kbd>Bit counting</kbd> <kbd>Divisor sums</kbd><br><br>**🔗 LeetCode**<br>[#7 Reverse Integer](https://leetcode.com/problems/reverse-integer/) · [#9 Palindrome Number](https://leetcode.com/problems/palindrome-number/) · [#1134 Armstrong Number](https://leetcode.com/problems/armstrong-number/) · [#191 Number of 1 Bits](https://leetcode.com/problems/number-of-1-bits/) | [Day1.java](Day1.java) |
+| 🏖️ Holiday | **Day 2** | **No class or coding exercises scheduled** | [Day2.java](Day2.java) |
+| ✅ Complete | **Day 3** | **🧠 Practice**<br><kbd>Recursive countdown</kbd> <kbd>Spiral matrix</kbd><br><br>**🔗 LeetCode**<br>[#54 Spiral Matrix](https://leetcode.com/problems/spiral-matrix/) | [Day3.java](Day3.java) |
+| ✅ Complete | **Day 4** | **🧠 Practice**<br><kbd>Power of two</kbd> <kbd>Water-tank simulation</kbd> <kbd>Number and X patterns</kbd> <kbd>Happy number</kbd> <kbd>FizzBuzz</kbd> <kbd>Age and grade conditions</kbd> <kbd>Two Sum: brute force + HashMap</kbd><br><br>**🔗 LeetCode**<br>[#231 Power of Two](https://leetcode.com/problems/power-of-two/) · [#202 Happy Number](https://leetcode.com/problems/happy-number/) · [#412 Fizz Buzz](https://leetcode.com/problems/fizz-buzz/) · [#1 Two Sum](https://leetcode.com/problems/two-sum/) | [Day4.java](Day4.java) |
+| ✅ Complete | **Day 5** | **🧠 Practice**<br><kbd>Merge sorted arrays</kbd> <kbd>Roman numeral conversion</kbd><br><br>**🔗 LeetCode**<br>[#88 Merge Sorted Array (in-place variant)](https://leetcode.com/problems/merge-sorted-array/) · [#13 Roman to Integer](https://leetcode.com/problems/roman-to-integer/) | [Day5.java](Day5.java) |
+| ✅ Complete | **Day 6** | **🧠 Practice**<br><kbd>Recursion call flow</kbd> <kbd>Consecutive-character compression</kbd> <kbd>Frequency counting</kbd> <kbd>First unique character</kbd> <kbd>Missing number</kbd> <kbd>Maximum subarray</kbd> <kbd>Unique-digit range counting</kbd><br><br>**🔗 LeetCode**<br>[#443 String Compression](https://leetcode.com/problems/string-compression/) · [#387 First Unique Character in a String](https://leetcode.com/problems/first-unique-character-in-a-string/) · [#268 Missing Number (input-range variant)](https://leetcode.com/problems/missing-number/) · [#53 Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) | [Day6.java](Day6.java) |
+| ✅ Complete | **Day 7** | **🧠 Practice**<br><kbd>CamelCase to sentence</kbd> <kbd>Longest unique-character substring</kbd> <kbd>Equal-value operations</kbd> <kbd>Query-based operations</kbd> <kbd>Gas-station circuit</kbd> <kbd>Reverse vowels</kbd><br><br>**🔗 LeetCode**<br>[#3 Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) · [#462 Minimum Moves to Equal Array Elements II](https://leetcode.com/problems/minimum-moves-to-equal-array-elements-ii/) · [#2602 Minimum Operations to Make All Array Elements Equal](https://leetcode.com/problems/minimum-operations-to-make-all-array-elements-equal/) · [#134 Gas Station](https://leetcode.com/problems/gas-station/) · [#345 Reverse Vowels of a String](https://leetcode.com/problems/reverse-vowels-of-a-string/) | [Day7.java](Day7.java) |
+
+*Only direct or close LeetCode matches are linked; “variant” indicates a different input or constraint format.*
 
 ---
 
@@ -57,8 +63,8 @@ Special thanks to:
 ## 📈 Course Statistics
 
 **Repository Content:**
-- 6 Java practice files
-- Day 1 to Day 6 exercises
+- 7 Java practice files
+- Day 1 to Day 7 exercises
 - Number problems, recursion, matrices, arrays, strings, and Java collections
 
 **Learning Outcomes:**
@@ -70,7 +76,7 @@ Special thanks to:
 
 ---
 
-**Last Updated**: Dec 7, 2026  
+**Last Updated**: Dec 8, 2026  
 **Course Version**: 1.0  
 **Maintained by**: Technical Trainer ([Shivam Bansal](https://shivambansal.co.in))
 

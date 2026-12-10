@@ -8,10 +8,10 @@
 ![Level](https://img.shields.io/badge/Level-Intermediate-yellow?style=flat-square)
 ![Course](https://img.shields.io/badge/Course-LBRCE%204th%20Yr%20Sem%202-blue?style=flat-square)
 ![Days](https://img.shields.io/badge/Duration-10%20Days-brightgreen?style=flat-square)
-![Status](https://img.shields.io/badge/Status-Ongoing%20🔄-orange?style=flat-square)
+![Status](https://img.shields.io/badge/Status-Training%20Completed-brightgreen?style=flat-square)
 
 [Java Collections Framework PPT](https://canva.link/jcoydtjpoltbdii)  👈Click 
-<!-- [Java Questions](https://canva.link/gkgxetl746h6qab)  👈Click  -->
+[Java Questions](https://canva.link/gkgxetl746h6qab)  👈Click 
 
 
 
@@ -32,6 +32,9 @@
 | ✅ Complete | **Day 5** | **🧠 Practice**<br><kbd>Merge sorted arrays</kbd> <kbd>Roman numeral conversion</kbd><br><br>**🔗 LeetCode**<br>[#88 Merge Sorted Array (in-place variant)](https://leetcode.com/problems/merge-sorted-array/) · [#13 Roman to Integer](https://leetcode.com/problems/roman-to-integer/) | [Day5.java](Day5.java) |
 | ✅ Complete | **Day 6** | **🧠 Practice**<br><kbd>Recursion call flow</kbd> <kbd>Consecutive-character compression</kbd> <kbd>Frequency counting</kbd> <kbd>First unique character</kbd> <kbd>Missing number</kbd> <kbd>Maximum subarray</kbd> <kbd>Unique-digit range counting</kbd><br><br>**🔗 LeetCode**<br>[#443 String Compression](https://leetcode.com/problems/string-compression/) · [#387 First Unique Character in a String](https://leetcode.com/problems/first-unique-character-in-a-string/) · [#268 Missing Number (input-range variant)](https://leetcode.com/problems/missing-number/) · [#53 Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) | [Day6.java](Day6.java) |
 | ✅ Complete | **Day 7** | **🧠 Practice**<br><kbd>CamelCase to sentence</kbd> <kbd>Longest unique-character substring</kbd> <kbd>Equal-value operations</kbd> <kbd>Query-based operations</kbd> <kbd>Gas-station circuit</kbd> <kbd>Reverse vowels</kbd><br><br>**🔗 LeetCode**<br>[#3 Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) · [#462 Minimum Moves to Equal Array Elements II](https://leetcode.com/problems/minimum-moves-to-equal-array-elements-ii/) · [#2602 Minimum Operations to Make All Array Elements Equal](https://leetcode.com/problems/minimum-operations-to-make-all-array-elements-equal/) · [#134 Gas Station](https://leetcode.com/problems/gas-station/) · [#345 Reverse Vowels of a String](https://leetcode.com/problems/reverse-vowels-of-a-string/) | [Day7.java](Day7.java) |
+| ✅ Complete | **Day 8** | **🧠 Practice**<br><kbd>Pair counting</kbd> <kbd>Target sum</kbd> <kbd>HashMap optimization</kbd><br><br>**🔗 LeetCode**<br>[#1 Two Sum](https://leetcode.com/problems/two-sum/) | [Day8.java](Day8.java) |
+| ✅ Complete | **Day 9** | **🧠 Practice**<br><kbd>Minimum train platforms</kbd> <kbd>Product except self</kbd> <kbd>Zero handling</kbd><br><br>**🔗 LeetCode**<br>[#238 Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | [Day9.java](Day9.java) |
+| 📒 Additional Practice | **Questions Not Covered in Class** | **🧠 Practice**<br><kbd>Sentence reconstruction</kbd> <kbd>Minimum gifts</kbd> <kbd>Heap operations</kbd> <kbd>Reverse Floyd's triangle</kbd> | [QuestiosNotCoveredInClass.java](QuestiosNotCoveredInClass.java) |
 
 *Only direct or close LeetCode matches are linked; “variant” indicates a different input or constraint format.*
 
@@ -63,9 +66,9 @@ Special thanks to:
 ## 📈 Course Statistics
 
 **Repository Content:**
-- 7 Java practice files
-- Day 1 to Day 7 exercises
-- Number problems, recursion, matrices, arrays, strings, and Java collections
+- 10 Java practice files
+- Day 1 to Day 9 exercises plus additional codes not covered in class
+- Number problems, recursion, matrices, arrays, strings, HashMaps, heaps, and Java collections
 
 **Learning Outcomes:**
 - Core Java fundamentals
@@ -76,7 +79,7 @@ Special thanks to:
 
 ---
 
-**Last Updated**: Dec 8, 2026  
+**Last Updated**: Dec 10, 2026  
 **Course Version**: 1.0  
 **Maintained by**: Technical Trainer ([Shivam Bansal](https://shivambansal.co.in))
 

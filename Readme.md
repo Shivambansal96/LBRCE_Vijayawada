@@ -10,7 +10,7 @@
 ![Days](https://img.shields.io/badge/Duration-10%20Days-brightgreen?style=flat-square)
 ![Status](https://img.shields.io/badge/Status-Training%20Completed-brightgreen?style=flat-square)
 
-[Java Collections Framework PPT](https://canva.link/jcoydtjpoltbdii)  👈Click 
+[Java Collections Framework PPT](https://canva.link/jcoydtjpoltbdii)  👈Click  </br>
 [Java Questions](https://canva.link/gkgxetl746h6qab)  👈Click 
 
 
